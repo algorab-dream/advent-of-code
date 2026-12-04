@@ -13,7 +13,6 @@ type Part int
 const (
 	PART_ONE Part = 1
 	PART_TWO Part = 2
-	PATTERN       = "roygbv"
 )
 
 var filePath string
